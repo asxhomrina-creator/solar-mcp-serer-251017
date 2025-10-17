@@ -1,0 +1,18 @@
+server:
+  port: 8088
+spring:
+  application:
+    ###应用名
+    name: solar-mcp-serer
+  main:
+    banner-mode: off
+    web-application-type: none
+  ai:
+    mcp:
+      server:
+        name: solar-mcp-server
+        version: 1.0.0
+        type: async
+        sse-endpoint: /mcp/sse
+
+
